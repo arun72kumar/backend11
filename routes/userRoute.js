@@ -6,7 +6,7 @@ from "../contorllers/userController.js"
 // router instance
 const router = express.Router()
 //API
-// add //  http://localhost:8000/api/v1/user/add
+// add //  http://localhost:8000/api/v1/user/all
  router.post("/add",addUserController)
  router.get("/all",getUsersController)
 //  http://localhost:8000/api/v1/user/single
